@@ -1,0 +1,38 @@
+{
+  "name": "ecom-image-cdn",
+  "version": "1.0.0",
+  "description": "E-commerce image hosting using GitHub and jsDelivr CDN",
+  "main": "generate-cdn-links.js",
+  "scripts": {
+    "generate-links": "node generate-cdn-links.js",
+    "start": "node generate-cdn-links.js",
+    "test": "node generate-cdn-links.js"
+  },
+  "keywords": [
+    "cdn",
+    "jsdelivr",
+    "images",
+    "ecommerce",
+    "github",
+    "hosting",
+    "free-cdn"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/ecom-image-cdn.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/ecom-image-cdn/issues"
+  },
+  "homepage": "https://github.com/yourusername/ecom-image-cdn#readme",
+  "engines": {
+    "node": ">=12.0.0"
+  },
+  "files": [
+    "public/",
+    "generate-cdn-links.js",
+    "README.md"
+  ]
+}
